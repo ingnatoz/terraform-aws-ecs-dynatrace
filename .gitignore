@@ -1,0 +1,110 @@
+################################################################################
+# OS cruft (macOS / Windows / Linux)
+################################################################################
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+*.lnk
+*~
+
+################################################################################
+# IDEs / Editors
+################################################################################
+.idea/
+*.iml
+out/
+.idea_modules/
+
+# VS Code (useful workspace configs may be versioned)
+.vscode/
+!.vscode/extensions.json
+!.vscode/settings.json
+!.vscode/launch.json
+!.vscode/tasks.json
+
+.fleet/
+.history/
+
+################################################################################
+# Claude Code (personal files, not shared)
+################################################################################
+CLAUDE.local.md
+.claude/settings.local.json
+.claude/*.local
+
+################################################################################
+# Local environment variables
+################################################################################
+.env
+.env.*
+**/.env
+**/.env.*
+
+################################################################################
+# Config with secrets (do NOT version, they hold sensitive values)
+################################################################################
+terraform/config/parameter-store/parameters.json
+
+################################################################################
+# Terraform
+################################################################################
+# Local working directory
+**/.terraform/
+
+# Lockfiles: each user generates their own with `terraform init`
+**/.terraform.lock.hcl
+**/.terraform.lock.hcl.backup
+
+# State files (must not be versioned)
+**/terraform.tfstate
+**/terraform.tfstate.*
+**/*.tfstate
+**/*.tfstate.*
+
+# Crash logs
+crash.log
+crash.*.log
+
+# Plan files (binary/temporary)
+*.tfplan
+*.tfplan.*
+plan.out
+
+# Local overrides
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# CLI config files (local)
+.terraformrc
+terraform.rc
+
+# TFVars (often hold secrets); examples/templates are allowed
+**/*.tfvars
+**/*.auto.tfvars
+!**/*.tfvars.example
+!**/*.tfvars.sample
+!**/*.auto.tfvars.example
+!**/*.auto.tfvars.sample
+
+################################################################################
+# AWS / Local credentials
+################################################################################
+.aws/
+
+################################################################################
+# Logs / temporary files
+################################################################################
+*.log
+*.tmp
+*.swp
+*.swo
+*.out
+.makerun/
+note.txt
